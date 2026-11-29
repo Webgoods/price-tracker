@@ -1,6 +1,6 @@
 {
- "date": "2026-11-27",
- "updated": "2026-11-27T11:26:53+00:00",
+ "date": "2026-11-29",
+ "updated": "2026-11-29T13:29:20+00:00",
  "products": {
   "rx9070xt": {
    "sources": {
@@ -8,35 +8,35 @@
     "MediaWorld": "ok (12)",
     "Trovaprezzi": "ok (20)"
    },
-   "offers": 27
+   "offers": 26
   },
   "gmktec-k8-plus": {
    "sources": {
-    "Amazon.it": "ok (0)",
+    "Amazon.it": "ok (23)",
     "MediaWorld": "ok (12)",
     "Trovaprezzi": "ok (6)"
    },
-   "offers": 5
+   "offers": 8
   },
   "beelink-ser8": {
    "sources": {
-    "Amazon.it": "ok (0)",
+    "Amazon.it": "ok (29)",
     "MediaWorld": "ok (12)",
     "Trovaprezzi": "ok (3)"
    },
-   "offers": 4
+   "offers": 11
   },
   "geekom-a8-max": {
    "sources": {
-    "Amazon.it": "ok (0)",
+    "Amazon.it": "ok (30)",
     "MediaWorld": "ok (12)",
     "Trovaprezzi": "ok (2)"
    },
-   "offers": 2
+   "offers": 3
   },
   "gmktec-m7-ultra": {
    "sources": {
-    "Amazon.it": "errore: HTTP Error 503: Service Unavailable",
+    "Amazon.it": "ok (0)",
     "MediaWorld": "ok (12)",
     "Trovaprezzi": "ok (2)"
    },
@@ -44,11 +44,11 @@
   },
   "nipogi-am06-pro": {
    "sources": {
-    "Amazon.it": "errore: HTTP Error 503: Service Unavailable",
+    "Amazon.it": "ok (20)",
     "MediaWorld": "ok (12)",
-    "Trovaprezzi": "ok (6)"
+    "Trovaprezzi": "ok (5)"
    },
-   "offers": 4
+   "offers": 2
   }
  },
  "notified": {}
