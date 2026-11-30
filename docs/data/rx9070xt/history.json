@@ -444,5 +444,17 @@
    "MediaWorld": 1125.84
   },
   "source": "negozi"
+ },
+ {
+  "date": "2026-11-30",
+  "min_price": 1086.54,
+  "avg_top10": 1242.36,
+  "offers": 7,
+  "cheapest_model": "ASUS Prime Radeon RX 9070 XT 16 GB GDDR6 OC, SCHEDA GRAFICA, 16 GB",
+  "cheapest_shop": "MediaWorld",
+  "by_shop": {
+   "MediaWorld": 1086.54
+  },
+  "source": "negozi"
  }
 ]

@@ -311,5 +311,17 @@
    "Trovaprezzi": 627.27
   },
   "source": "negozi"
+ },
+ {
+  "date": "2026-11-30",
+  "min_price": 529.0,
+  "avg_top10": 529.0,
+  "offers": 1,
+  "cheapest_model": "ACEMAGICIAN AM06PRO Mini PC, AMD Ryzen 7 7730U (8C/16T, Fino a 4.5GHz), Mini Computer 32GB DDR4/1024GB M.2 SSD,AMD Radeon Vega 8,WIFI 6/Type-C/per Ufficio",
+  "cheapest_shop": "Amazon.it",
+  "by_shop": {
+   "Amazon.it": 529.0
+  },
+  "source": "negozi"
  }
 ]
