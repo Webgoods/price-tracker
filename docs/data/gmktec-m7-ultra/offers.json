@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-30T12:01:31+00:00",
+ "updated": "2026-12-01T11:14:04+00:00",
  "sources": {
-  "Amazon.it": "ok (30)",
+  "Amazon.it": "ok (29)",
   "MediaWorld": "ok (12)",
-  "Trovaprezzi": "errore: [Errno 32] Broken pipe"
+  "Trovaprezzi": "ok (2)"
  },
  "offers": [
   {
@@ -17,7 +17,7 @@
    "rank": 2,
    "model": "GMKtec Mini PC M7 Ultra, Ryzen 7 Pro 6850U, 32G RAM 1T SSD",
    "shop": "Amazon.it",
-   "price": 1027.4,
+   "price": 820.67,
    "url": "https://www.amazon.it/dp/B0DDSK66TK"
   }
  ]
