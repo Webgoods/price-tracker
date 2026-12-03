@@ -1,199 +1,185 @@
 {
- "updated": "2026-12-02T11:17:46+00:00",
+ "updated": "2026-12-03T10:43:56+00:00",
  "sources": {
-  "Amazon.it": "errore: HTTP Error 503: Service Unavailable",
+  "Amazon.it": "ok (28)",
   "MediaWorld": "ok (12)",
-  "Trovaprezzi": "ok (20)"
+  "Trovaprezzi": "errore: WebSocket chiuso"
  },
  "offers": [
   {
    "rank": 1,
-   "model": "Asrock VGA ASROCK RX 9070 XT 16GB CHALLENGER — Market2go",
-   "shop": "Trovaprezzi",
-   "price": 898.64,
-   "url": "https://www.trovaprezzi.it/goto/911930841?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxYlgxcDF6VklxbWZQcXkyZHFKNEViUTlYZUxwRXFzTSt3PT01&search=YW1kIHJ4IDkwNzAgeHQJMjg1&pos=1&nb_results=126&pc=126&sc=0&tc=0&offer_ss=pc&tr=prezzo"
+   "model": "XFX Swift AMD Radeon RX 9070XT White Triple Fan Gaming Edition con 16 GB GDDR6",
+   "shop": "Amazon.it",
+   "price": 929.99,
+   "url": "https://www.amazon.it/dp/B0GVFW17D8"
   },
   {
    "rank": 2,
-   "model": "Sapphire Pulse Radeon RX 9070 XT Amd 16 GB GDDR6 - Grafikkarte - 16.384 MB - 11348-03-20G — GigaTrade",
-   "shop": "Trovaprezzi",
-   "price": 1003.63,
-   "url": "https://www.trovaprezzi.it/goto/840861044?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxYlgxcDF6VklxbWZQcXkyZHFKNEViUTlYZUxwRXFzTSt3PT01&search=YW1kIHJ4IDkwNzAgeHQJMjg1&pos=2&nb_results=126&pc=126&sc=0&tc=0&offer_ss=pc&tr=prezzo"
+   "model": "XFX RX 9070XT Swift Gaming 16GB GDDR6 Black",
+   "shop": "Amazon.it",
+   "price": 999.0,
+   "url": "https://www.amazon.it/dp/B0DXLG4FJ3"
   },
   {
    "rank": 3,
-   "model": "XFX VGA 16GB RADEON RX9070XT SWIFT OC Gaming 3xDP/1xHDMI SWIFT AMD Radeon RX 9070XT OC Gaming Edition - Grafikkarte - RX-97TSWF3B9 — GigaTrade",
-   "shop": "Trovaprezzi",
-   "price": 1023.04,
-   "url": "https://www.trovaprezzi.it/goto/840862683?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxYlgxcDF6VklxbWZQcXkyZHFKNEViUTlYZUxwRXFzTSt3PT01&search=YW1kIHJ4IDkwNzAgeHQJMjg1&pos=3&nb_results=126&pc=126&sc=0&tc=0&offer_ss=pc&tr=prezzo"
+   "model": "Gigabyte Radeon RX 9070 XT GAMING OC 16G Scheda Grafica - 16 GB GDDR6, 256 bit, PCI-E 5.0, 3060 MHz Frequenza Base, 2 x DisplayPort, 2 x HDMI, GV-R9070XTGAMING OC-16GD",
+   "shop": "Amazon.it",
+   "price": 1034.99,
+   "url": "https://www.amazon.it/dp/B0DT7B79K9"
   },
   {
    "rank": 4,
-   "model": "XFX VGA 16GB RADEON RX9070XT SWIFT WHITE OC Gaming 3xDP/1xHDMI SWIFT AMD Radeon RX 9070XT WHITE OC Gaming Edition - Grafikkarte - RX-97TSWF3W9 — GigaTrade",
-   "shop": "Trovaprezzi",
-   "price": 1023.73,
-   "url": "https://www.trovaprezzi.it/goto/840864836?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxYlgxcDF6VklxbWZQcXkyZHFKNEViUTlYZUxwRXFzTSt3PT01&search=YW1kIHJ4IDkwNzAgeHQJMjg1&pos=4&nb_results=126&pc=126&sc=0&tc=0&offer_ss=pc&tr=prezzo"
+   "model": "XFX Quicksilver AMD Radeon RX 9070 XT Triple Fan 16GB GDDR6 FSR 4",
+   "shop": "Amazon.it",
+   "price": 1059.0,
+   "url": "https://www.amazon.it/dp/B0DXVPZDL5"
   },
   {
    "rank": 5,
-   "model": "XFX VGA 16GB Radeon RX9070XT Mercury OC Gaming 3xDP/1xHDMI AMD Radeon RX 9070XT - Grafikkarte - 16.384 MB - RX-97TRGBBB9 — GigaTrade",
-   "shop": "Trovaprezzi",
-   "price": 1037.45,
-   "url": "https://www.trovaprezzi.it/goto/840863544?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxYlgxcDF6VklxbWZQcXkyZHFKNEViUTlYZUxwRXFzTSt3PT01&search=YW1kIHJ4IDkwNzAgeHQJMjg1&pos=5&nb_results=126&pc=126&sc=0&tc=0&offer_ss=pc&tr=prezzo"
+   "model": "Xfx Rx 9070xt Mercury Magnetic Air Rgb Gaming 16gb Oc Black Retail - 16.384 Mb (rX-97tmargb9)",
+   "shop": "Amazon.it",
+   "price": 1099.0,
+   "url": "https://www.amazon.it/dp/B0DXVYQN67"
   },
   {
    "rank": 6,
-   "model": "SAPPHIRE PULSE AMD RADEON RX 9070 XT GAMING 16GB — A&D Gaming",
-   "shop": "Trovaprezzi",
-   "price": 1039.99,
-   "url": "https://www.trovaprezzi.it/goto/965546472?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxYlgxcDF6VklxbWZQcXkyZHFKNEViUTlYZUxwRXFzTSt3PT01&search=YW1kIHJ4IDkwNzAgeHQJMjg1&pos=6&nb_results=126&pc=126&sc=0&tc=0&offer_ss=pc&tr=prezzo"
+   "model": "XFX Mercury AMD Radeon RX 9070XT OC White Magnetic Air Edition con RGB 16 GB GDDR6 HDMI 3xDP, AMD RDNA™ 4 (RX-97TMARGW9)",
+   "shop": "Amazon.it",
+   "price": 1099.0,
+   "url": "https://www.amazon.it/dp/B0DWP6PY32"
   },
   {
    "rank": 7,
-   "model": "Asrock - Radeon RX 9070 XT Steel Legend DarkAMD Radeon RX 9070 XT 16 GB GDDR6 - SPEDIZIONE GRATUITA — Eprice",
-   "shop": "Trovaprezzi",
-   "price": 1040.99,
-   "url": "https://www.trovaprezzi.it/goto/973392500?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxYlgxcDF6VklxbWZQcXkyZHFKNEViUTlYZUxwRXFzTSt3PT01&search=YW1kIHJ4IDkwNzAgeHQJMjg1&pos=7&nb_results=126&pc=126&sc=0&tc=0&offer_ss=pc&tr=prezzo"
+   "model": "Sapphire 11348-03-20G Pulse - Scheda grafica da gioco AMD Radeon™ RX 9070 XT con 16 GB GDDR6, AMD RDNA 4",
+   "shop": "Amazon.it",
+   "price": 1129.58,
+   "url": "https://www.amazon.it/dp/B0DTHMPWFR"
   },
   {
    "rank": 8,
-   "model": "SAPPHIRE - PURE Radeon RX 9070 XT AMD 16 GB GDDR6 - SPEDIZIONE GRATUITA — Eprice",
-   "shop": "Trovaprezzi",
-   "price": 1043.99,
-   "url": "https://www.trovaprezzi.it/goto/1004063572?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxYlgxcDF6VklxbWZQcXkyZHFKNEViUTlYZUxwRXFzTSt3PT01&search=YW1kIHJ4IDkwNzAgeHQJMjg1&pos=8&nb_results=126&pc=126&sc=0&tc=0&offer_ss=pc&tr=prezzo"
+   "model": "ASRock Challenger - Grafikkarte - Radeon RX 9070 XT",
+   "shop": "Amazon.it",
+   "price": 1135.17,
+   "url": "https://www.amazon.it/dp/B0FSSYTD49"
   },
   {
    "rank": 9,
-   "model": "XFX VGA 16GB RADEON RX9070XT Quicksilver WHITE OC Gaming 3xDP/1xHDMI AMD - Grafikkarte - RX-97TQICKW9 — GigaTrade",
-   "shop": "Trovaprezzi",
-   "price": 1058.1,
-   "url": "https://www.trovaprezzi.it/goto/840862250?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxYlgxcDF6VklxbWZQcXkyZHFKNEViUTlYZUxwRXFzTSt3PT01&search=YW1kIHJ4IDkwNzAgeHQJMjg1&pos=9&nb_results=126&pc=126&sc=0&tc=0&offer_ss=pc&tr=prezzo"
+   "model": "ASUS PRIME RX9070XT OC, Scheda Grafica 16 GB GDDR6 AMD Radeon, Nera",
+   "shop": "Amazon.it",
+   "price": 1137.28,
+   "url": "https://www.amazon.it/dp/B0DSG52H7D"
   },
   {
    "rank": 10,
-   "model": "Sapphire Pure Radeon RX 9070 XT AMD 16 GB GDDR6 - Grafikkarte - 16.384 MB - 11348-02-20G — GigaTrade",
-   "shop": "Trovaprezzi",
-   "price": 1060.49,
-   "url": "https://www.trovaprezzi.it/goto/840862675?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxYlgxcDF6VklxbWZQcXkyZHFKNEViUTlYZUxwRXFzTSt3PT01&search=YW1kIHJ4IDkwNzAgeHQJMjg1&pos=10&nb_results=126&pc=126&sc=0&tc=0&offer_ss=pc&tr=prezzo"
+   "model": "Sapphire PULSE Radeon RX 9070 XT AMD 16 GB GDDR6",
+   "shop": "Amazon.it",
+   "price": 1160.61,
+   "url": "https://www.amazon.it/dp/B0DRPRZMK2"
   },
   {
    "rank": 11,
-   "model": "ASUS Prime -RX9070XT-O16G-WHITE AMD Radeon RX 9070 XT 16 GB GDDR6 - 90YV0L75-M0NA00 — GigaTrade",
-   "shop": "Trovaprezzi",
-   "price": 1062.4,
-   "url": "https://www.trovaprezzi.it/goto/840864891?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxYlgxcDF6VklxbWZQcXkyZHFKNEViUTlYZUxwRXFzTSt3PT01&search=YW1kIHJ4IDkwNzAgeHQJMjg1&pos=11&nb_results=126&pc=126&sc=0&tc=0&offer_ss=pc&tr=prezzo"
+   "model": "POWERCOLOR Radeon RX 9070 XT Reaper (16 GB GDDR6/PCI Express 5.0/2970 MHz/20000 MHz)",
+   "shop": "Amazon.it",
+   "price": 1170.57,
+   "url": "https://www.amazon.it/dp/B0DSWJJRQX"
   },
   {
    "rank": 12,
-   "model": "XFX Scheda Video XFX AMD Radeon RX 9070XT SWIFT Gaming 16 GB GDDR6 Bianco — Redgaming",
-   "shop": "Trovaprezzi",
-   "price": 1065.8,
-   "url": "https://www.trovaprezzi.it/goto/845993596?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxYlgxcDF6VklxbWZQcXkyZHFKNEViUTlYZUxwRXFzTSt3PT01&search=YW1kIHJ4IDkwNzAgeHQJMjg1&pos=12&nb_results=126&pc=126&sc=0&tc=0&offer_ss=pc&tr=prezzo"
+   "model": "Sapphire Pure Radeon RX 9070 XT - Grafikkarte",
+   "shop": "Amazon.it",
+   "price": 1213.46,
+   "url": "https://www.amazon.it/dp/B0DRPRKYR6"
   },
   {
    "rank": 13,
-   "model": "XFX - Swift Radeon RX 9070 XT Gaming Edition AMD 16 GB GDDR6 - SPEDIZIONE GRATUITA — Eprice",
-   "shop": "Trovaprezzi",
-   "price": 1067.73,
-   "url": "https://www.trovaprezzi.it/goto/930106658?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxYlgxcDF6VklxbWZQcXkyZHFKNEViUTlYZUxwRXFzTSt3PT01&search=YW1kIHJ4IDkwNzAgeHQJMjg1&pos=14&nb_results=126&pc=126&sc=0&tc=0&offer_ss=pc&tr=prezzo"
-  },
-  {
-   "rank": 14,
-   "model": "ASUS Scheda Video AMD Asus Prime RX 9070XT Fight Edition 16GB OC GDDR6 Nero — Redgaming",
-   "shop": "Trovaprezzi",
-   "price": 1068.3,
-   "url": "https://www.trovaprezzi.it/goto/845993370?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxYlgxcDF6VklxbWZQcXkyZHFKNEViUTlYZUxwRXFzTSt3PT01&search=YW1kIHJ4IDkwNzAgeHQJMjg1&pos=13&nb_results=126&pc=126&sc=0&tc=0&offer_ss=pc&tr=prezzo"
-  },
-  {
-   "rank": 15,
-   "model": "ASROCK Scheda Video AMD ASRock Radeon RX 9070 XT 16GB Steel Legend Bianco — Redgaming",
-   "shop": "Trovaprezzi",
-   "price": 1079.0,
-   "url": "https://www.trovaprezzi.it/goto/845993359?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxYlgxcDF6VklxbWZQcXkyZHFKNEViUTlYZUxwRXFzTSt3PT01&search=YW1kIHJ4IDkwNzAgeHQJMjg1&pos=15&nb_results=126&pc=126&sc=0&tc=0&offer_ss=pc&tr=prezzo"
-  },
-  {
-   "rank": 16,
-   "model": "SAPPHIRE Scheda Video Sapphire PULSE Radeon RX 9070 XT AMD 16 GB GDDR6 Nero — Redgaming",
-   "shop": "Trovaprezzi",
-   "price": 1079.0,
-   "url": "https://www.trovaprezzi.it/goto/846048478?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxYlgxcDF6VklxbWZQcXkyZHFKNEViUTlYZUxwRXFzTSt3PT01&search=YW1kIHJ4IDkwNzAgeHQJMjg1&pos=16&nb_results=126&pc=126&sc=0&tc=0&offer_ss=pc&tr=prezzo"
-  },
-  {
-   "rank": 17,
-   "model": "ASROCK Scheda Video ASRock AMD Radeon RX 9070 XT Steel Legend Dark 16GB GDDR6 Nero — Redgaming",
-   "shop": "Trovaprezzi",
-   "price": 1079.0,
-   "url": "https://www.trovaprezzi.it/goto/879767636?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxYlgxcDF6VklxbWZQcXkyZHFKNEViUTlYZUxwRXFzTSt3PT01&search=YW1kIHJ4IDkwNzAgeHQJMjg1&pos=17&nb_results=126&pc=126&sc=0&tc=0&offer_ss=pc&tr=prezzo"
-  },
-  {
-   "rank": 18,
-   "model": "ASROCK Scheda Video ASRock AMD Radeon RX 9070 XT Challenger 16GB Nero — Redgaming",
-   "shop": "Trovaprezzi",
-   "price": 1079.0,
-   "url": "https://www.trovaprezzi.it/goto/881530054?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxYlgxcDF6VklxbWZQcXkyZHFKNEViUTlYZUxwRXFzTSt3PT01&search=YW1kIHJ4IDkwNzAgeHQJMjg1&pos=18&nb_results=126&pc=126&sc=0&tc=0&offer_ss=pc&tr=prezzo"
-  },
-  {
-   "rank": 19,
-   "model": "XFX Scheda Video XFX AMD Radeon RX 9070XT MERCURY Gaming RGB 16GB OC GDDR6 Bianco — Redgaming",
-   "shop": "Trovaprezzi",
-   "price": 1082.5,
-   "url": "https://www.trovaprezzi.it/goto/877519327?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxYlgxcDF6VklxbWZQcXkyZHFKNEViUTlYZUxwRXFzTSt3PT01&search=YW1kIHJ4IDkwNzAgeHQJMjg1&pos=19&nb_results=126&pc=126&sc=0&tc=0&offer_ss=pc&tr=prezzo"
-  },
-  {
-   "rank": 20,
-   "model": "XFX Scheda Video AMD XFX Radeon RX 9070XT QUICKSILVER Gaming 16GB Bianco — Redgaming",
-   "shop": "Trovaprezzi",
-   "price": 1082.5,
-   "url": "https://www.trovaprezzi.it/goto/845994194?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxYlgxcDF6VklxbWZQcXkyZHFKNEViUTlYZUxwRXFzTSt3PT01&search=YW1kIHJ4IDkwNzAgeHQJMjg1&pos=20&nb_results=126&pc=126&sc=0&tc=0&offer_ss=pc&tr=prezzo"
-  },
-  {
-   "rank": 21,
-   "model": "ASUS Prime Radeon RX 9070 XT 16 GB GDDR6 OC, SCHEDA GRAFICA, 16 GB",
-   "shop": "MediaWorld",
-   "price": 1169.52,
-   "url": "https://www.mediaworld.it/it/product/_asus-prime-radeon-rx-9070-xt-16-gb-oc-scheda-grafica-16-gb-155889833.html"
-  },
-  {
-   "rank": 22,
    "model": "GIGABYTE Radeon RX 9070 XT GAMING OC 16G, SCHEDA GRAFICA, 16 GB",
    "shop": "MediaWorld",
    "price": 1215.33,
    "url": "https://www.mediaworld.it/it/product/_gigabyte-radeon-rx-9070-xt-gaming-oc-16g-scheda-grafica-16-gb-155880434.html"
   },
   {
-   "rank": 23,
+   "rank": 14,
+   "model": "ASUS Scheda grafica Prime Radeon™ RX 9070 XT OC Edition (PCIe 5.0, HDMI/DP 2.1, design a slot 2.5, ventole assiali tecnologiche, cuscinetti a doppia sfera per ventole, doppio BIOS, protezione GPU)",
+   "shop": "Amazon.it",
+   "price": 1225.32,
+   "url": "https://www.amazon.it/dp/B0DRRMZDH6"
+  },
+  {
+   "rank": 15,
+   "model": "ASUS Prime Radeon RX 9070 XT 16 GB GDDR6 OC, SCHEDA GRAFICA, 16 GB",
+   "shop": "MediaWorld",
+   "price": 1225.97,
+   "url": "https://www.mediaworld.it/it/product/_asus-prime-radeon-rx-9070-xt-16-gb-oc-scheda-grafica-16-gb-155889833.html"
+  },
+  {
+   "rank": 16,
    "model": "XFX Mercury AMD Radeon RX 9070 XT OC Gaming Edition 16 GB GDDR6, SCHEDA GRAFICA, 16 GB",
    "shop": "MediaWorld",
-   "price": 1245.43,
+   "price": 1241.87,
    "url": "https://www.mediaworld.it/it/product/_xfx-mercury-amd-radeon-rx-9070-xt-oc-gaming-edition-16-gb-gddr6-scheda-grafica-16-gb-160687818.html"
   },
   {
-   "rank": 24,
-   "model": "XFX Quicksilver AMD Radeon RX 9070 XT Gaming Edition 16 GB GDDR6, SCHEDA GRAFICA, 16 GB",
-   "shop": "MediaWorld",
-   "price": 1327.15,
-   "url": "https://www.mediaworld.it/it/product/_xfx-quicksilver-amd-radeon-rx-9070-xt-gaming-edition-16-gb-gddr6-scheda-grafica-16-gb-160708573.html"
+   "rank": 17,
+   "model": "Gigabyte AORUS Radeon RX 9070 XT ELITE 16G Scheda Grafica - 16 GB GDDR6, 256 bit, PCI-E 5.0, 3100 MHz Frequenza Base, 2 x DisplayPort, 2 x HDMI, GV-R9070XTAORUS E-16GD",
+   "shop": "Amazon.it",
+   "price": 1265.0,
+   "url": "https://www.amazon.it/dp/B0DT7C5ZC7"
   },
   {
-   "rank": 25,
+   "rank": 18,
+   "model": "Gigabyte Radeon RX 9070 XT GAMING OC ICE 16G Scheda Grafica - 16GB GDDR6, 256bit, PCI-E 5.0, 3060 MHz Frequenza core, 2 x DisplayPort, 2 x HDMI, GV-R907XGAMINGOCICE-16GD",
+   "shop": "Amazon.it",
+   "price": 1282.77,
+   "url": "https://www.amazon.it/dp/B0G14L8BLN"
+  },
+  {
+   "rank": 19,
+   "model": "Sapphire NITRO+ AMD RADEON™ RX 9070 XT GAMING OC 16GB DUAL HDMI/DUAL DP",
+   "shop": "Amazon.it",
+   "price": 1310.83,
+   "url": "https://www.amazon.it/dp/B0DRPPXB5X"
+  },
+  {
+   "rank": 20,
+   "model": "ASUS TUF GAMING RX9070XT OC, Scheda Grafica 16 GB GDDR6 AMD Radeon, Nera",
+   "shop": "Amazon.it",
+   "price": 1325.03,
+   "url": "https://www.amazon.it/dp/B0DSWJL78F"
+  },
+  {
+   "rank": 21,
+   "model": "ASUS TUF Gaming Radeon RX 9070 XT 16 GB OC, SCHEDA GRAFICA, 16 GB",
+   "shop": "MediaWorld",
+   "price": 1326.64,
+   "url": "https://www.mediaworld.it/it/product/_asus-tuf-gaming-radeon-rx-9070-xt-16-gb-oc-scheda-grafica-16-gb-155894268.html"
+  },
+  {
+   "rank": 22,
+   "model": "SAPPHIRE NITRO+ 9070 NITRO+ Radeon RX 9070 XT Gaming OC 16 GB Illuminazione RGB, SCHEDA GRAFICA, 16 GB",
+   "shop": "MediaWorld",
+   "price": 1580.87,
+   "url": "https://www.mediaworld.it/it/product/_sapphire-nitro-9070-nitro-radeon-rx-9070-xt-gaming-oc-16-gb-illuminazione-rgb-scheda-grafica-16-gb-176900605.html"
+  },
+  {
+   "rank": 23,
    "model": "SAPPHIRE RX 9070 XT Gaming OC 11348-09-20G NITRO+, SCHEDA GRAFICA, 16 GB",
    "shop": "MediaWorld",
    "price": 1587.89,
    "url": "https://www.mediaworld.it/it/product/_sapphire-rx-9070-xt-gaming-oc-11348-09-20g-nitro-scheda-grafica-16-gb-176900917.html"
   },
   {
-   "rank": 26,
+   "rank": 24,
    "model": "SAPPHIRE Radeon RX 9070 XT 16GB GDDR6, SCHEDA GRAFICA, 16 GB",
    "shop": "MediaWorld",
-   "price": 1609.86,
+   "price": 1623.0,
    "url": "https://www.mediaworld.it/it/product/_sapphire-radeon-rx-9070-xt-16gb-gddr6-scheda-grafica-16-gb-188187646.html"
   },
   {
-   "rank": 27,
-   "model": "SAPPHIRE NITRO+ 9070 NITRO+ Radeon RX 9070 XT Gaming OC 16 GB Illuminazione RGB, SCHEDA GRAFICA, 16 GB",
+   "rank": 25,
+   "model": "CAPTIVA DESKTOP GAMING Highend Gaming R10-6552, AMD, Ryzen 9 9900X, 4.4 GHz, Radeon™ RX 9070 XT, RAM 32 GB, 2 TB SSD",
    "shop": "MediaWorld",
-   "price": 1609.86,
-   "url": "https://www.mediaworld.it/it/product/_sapphire-nitro-9070-nitro-radeon-rx-9070-xt-gaming-oc-16-gb-illuminazione-rgb-scheda-grafica-16-gb-176900605.html"
+   "price": 4116.0,
+   "url": "https://www.mediaworld.it/it/product/_captiva-desktop-gaming-highend-gaming-r10-6552-amd-ryzen-9-9900x-44-ghz-radeontm-rx-9070-xt-ram-32-gb-2-tb-ssd-189151329.html"
   }
  ]
 }
