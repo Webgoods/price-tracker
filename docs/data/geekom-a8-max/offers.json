@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-02T11:17:46+00:00",
+ "updated": "2026-12-08T20:02:53+00:00",
  "sources": {
-  "Amazon.it": "errore: HTTP Error 503: Service Unavailable",
+  "Amazon.it": "ok (30)",
   "MediaWorld": "ok (12)",
   "Trovaprezzi": "ok (1)"
  },
  "offers": [
   {
    "rank": 1,
-   "model": "GEEKOM A8 Max Mini PC con AMD Ryzen 9 8945HS|32GB DDR5 e 1TB SSD | Sistema già pronto per l'uso| Doppia LAN 2.5G, USB4.0, Supporto 4K/8K - Per Creatori Professionali e Applicazioni Aziendali — Amazon.it Marketplace",
+   "model": "PHS memory Memoria RAM da 32 GB, compatibile con il mini PC GEEKOM A8 Max, tipo DDR5 SO DIMM, velocità 5600MHz — Kaufland",
    "shop": "Trovaprezzi",
-   "price": 1099.0,
-   "url": "https://www.trovaprezzi.it/goto/915514487?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxYlgxcDF6VklxbWZVUkEwdzJ1TE83Mm9HdGxsRHdTNFFBPT01&search=Z2Vla29tIGE4IG1heAkx0&pos=1&nb_results=1&pc=1&sc=0&tc=0&offer_ss=pc&tr=prezzo"
+   "price": 944.99,
+   "url": "https://www.trovaprezzi.it/goto/976740053?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxZnZaWWNFdFMzTUhaMFU2UW5HSzdJM2NSMHRIU3FTNXBRPT01&search=Z2Vla29tIGE4IG1heAkxMjU1&pos=1&nb_results=1&pc=1&sc=0&tc=0&offer_ss=pc&tr=prezzo"
   }
  ]
 }
