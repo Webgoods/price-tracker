@@ -524,5 +524,19 @@
    "MediaWorld": 1177.74
   },
   "source": "negozi"
+ },
+ {
+  "date": "2026-12-09",
+  "min_price": 920.03,
+  "avg_top10": 1011.3,
+  "offers": 45,
+  "cheapest_model": "Asrock VGA ASROCK RX 9070 XT 16GB CHALLENGER — Market2go",
+  "cheapest_shop": "Trovaprezzi",
+  "by_shop": {
+   "Trovaprezzi": 920.03,
+   "Amazon.it": 929.99,
+   "MediaWorld": 1178.08
+  },
+  "source": "negozi"
  }
 ]
