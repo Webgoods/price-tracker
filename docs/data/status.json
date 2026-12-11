@@ -1,54 +1,54 @@
 {
- "date": "2026-12-10",
- "updated": "2026-12-10T11:02:03+00:00",
+ "date": "2026-12-11",
+ "updated": "2026-12-11T11:24:57+00:00",
  "products": {
   "rx9070xt": {
    "sources": {
-    "Amazon.it": "ok (27)",
+    "Amazon.it": "errore: HTTP Error 503: Service Unavailable",
     "MediaWorld": "ok (12)",
     "Trovaprezzi": "ok (20)"
    },
-   "offers": 45
+   "offers": 30
   },
   "gmktec-k8-plus": {
    "sources": {
-    "Amazon.it": "ok (22)",
+    "Amazon.it": "errore: HTTP Error 503: Service Unavailable",
     "MediaWorld": "ok (12)",
-    "Trovaprezzi": "errore: WebSocket chiuso"
+    "Trovaprezzi": "ok (6)"
    },
-   "offers": 3
+   "offers": 4
   },
   "beelink-ser8": {
    "sources": {
-    "Amazon.it": "ok (29)",
+    "Amazon.it": "errore: HTTP Error 503: Service Unavailable",
     "MediaWorld": "ok (12)",
-    "Trovaprezzi": "errore: [Errno 32] Broken pipe"
+    "Trovaprezzi": "ok (3)"
    },
-   "offers": 9
+   "offers": 4
   },
   "geekom-a8-max": {
    "sources": {
-    "Amazon.it": "ok (29)",
+    "Amazon.it": "errore: HTTP Error 503: Service Unavailable",
     "MediaWorld": "ok (12)",
-    "Trovaprezzi": "errore: [Errno 32] Broken pipe"
+    "Trovaprezzi": "ok (1)"
    },
-   "offers": 0
+   "offers": 1
   },
   "gmktec-m7-ultra": {
    "sources": {
-    "Amazon.it": "ok (30)",
+    "Amazon.it": "errore: HTTP Error 503: Service Unavailable",
     "MediaWorld": "ok (12)",
-    "Trovaprezzi": "errore: [Errno 32] Broken pipe"
+    "Trovaprezzi": "ok (2)"
    },
-   "offers": 2
+   "offers": 0
   },
   "nipogi-am06-pro": {
    "sources": {
-    "Amazon.it": "ok (29)",
+    "Amazon.it": "errore: HTTP Error 503: Service Unavailable",
     "MediaWorld": "ok (12)",
-    "Trovaprezzi": "errore: [Errno 32] Broken pipe"
+    "Trovaprezzi": "ok (5)"
    },
-   "offers": 2
+   "offers": 1
   }
  },
  "notified": {}

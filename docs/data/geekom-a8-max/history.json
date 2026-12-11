@@ -368,5 +368,17 @@
    "Trovaprezzi": 944.99
   },
   "source": "negozi"
+ },
+ {
+  "date": "2026-12-11",
+  "min_price": 944.99,
+  "avg_top10": 944.99,
+  "offers": 1,
+  "cheapest_model": "PHS memory Memoria RAM da 32 GB, compatibile con il mini PC GEEKOM A8 Max, tipo DDR5 SO DIMM, velocità 5600MHz — Kaufland",
+  "cheapest_shop": "Trovaprezzi",
+  "by_shop": {
+   "Trovaprezzi": 944.99
+  },
+  "source": "negozi"
  }
 ]

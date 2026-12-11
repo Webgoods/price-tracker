@@ -552,5 +552,18 @@
    "MediaWorld": 1188.5
   },
   "source": "negozi"
+ },
+ {
+  "date": "2026-12-11",
+  "min_price": 929.99,
+  "avg_top10": 1035.02,
+  "offers": 30,
+  "cheapest_model": "XFX Swift AMD Radeon RX 9070XT White Triple Fan Gaming Edition con 16 GB GDDR6 — Amazon.it",
+  "cheapest_shop": "Trovaprezzi",
+  "by_shop": {
+   "Trovaprezzi": 929.99,
+   "MediaWorld": 1194.8
+  },
+  "source": "negozi"
  }
 ]

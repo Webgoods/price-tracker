@@ -1,24 +1,17 @@
 {
- "updated": "2026-12-10T11:02:03+00:00",
+ "updated": "2026-12-11T11:24:57+00:00",
  "sources": {
-  "Amazon.it": "ok (29)",
+  "Amazon.it": "errore: HTTP Error 503: Service Unavailable",
   "MediaWorld": "ok (12)",
-  "Trovaprezzi": "errore: [Errno 32] Broken pipe"
+  "Trovaprezzi": "ok (5)"
  },
  "offers": [
   {
    "rank": 1,
-   "model": "ACEMAGICIAN AM06PRO Mini PC, AMD Ryzen 7 7730U (8C/16T, Fino a 4.5GHz), Mini Computer 32GB DDR4/1024GB M.2 SSD,AMD Radeon Vega 8,WIFI 6/Type-C/per Ufficio",
-   "shop": "Amazon.it",
-   "price": 529.0,
-   "url": "https://www.amazon.it/dp/B0FFGS3N7J"
-  },
-  {
-   "rank": 2,
-   "model": "NiPoGi AM06PRO Mini PC,АMD Ryzen 5 7430U,WIN-11 Pro,32GB DDR4,1TB SSD",
-   "shop": "Amazon.it",
-   "price": 609.99,
-   "url": "https://www.amazon.it/dp/B0HBBN7YVF"
+   "model": "NiPoGi AM06PRO Mini PC Ryzen 7 7730U W 11 Pro (8C/16T fino a 4,5 GHz) 32GB DDR4 — eBay",
+   "shop": "Trovaprezzi",
+   "price": 683.66,
+   "url": "https://www.trovaprezzi.it/goto/958563421?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxUzJYWmZ6Y2JVeFdYSE5nK0x4Y3pseHVzTWxzRFo3SEVnPT01&search=bmlwb2dpIGFtMDYgcHJvCTE1&pos=4&nb_results=5&pc=5&sc=0&tc=0&offer_ss=pc&tr=prezzo"
   }
  ]
 }
