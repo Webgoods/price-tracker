@@ -579,5 +579,19 @@
    "MediaWorld": 1228.27
   },
   "source": "negozi"
+ },
+ {
+  "date": "2026-12-14",
+  "min_price": 1034.99,
+  "avg_top10": 1087.82,
+  "offers": 48,
+  "cheapest_model": "Gigabyte Radeon RX 9070 XT GAMING OC 16G Scheda Grafica - 16 GB GDDR6, 256 bit, PCI-E 5.0, 3060 MHz Frequenza Base, 2 x DisplayPort, 2 x HDMI, GV-R9070XTGAMING OC-16GD",
+  "cheapest_shop": "Amazon.it",
+  "by_shop": {
+   "Amazon.it": 1034.99,
+   "Trovaprezzi": 1049.99,
+   "MediaWorld": 1228.27
+  },
+  "source": "negozi"
  }
 ]
