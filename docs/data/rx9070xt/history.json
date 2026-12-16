@@ -606,5 +606,19 @@
    "MediaWorld": 1228.27
   },
   "source": "negozi"
+ },
+ {
+  "date": "2026-12-16",
+  "min_price": 1049.99,
+  "avg_top10": 1087.12,
+  "offers": 47,
+  "cheapest_model": "ASUS PRIME RX9070XT OC, Scheda Grafica 16 GB GDDR6 AMD Radeon, Nera",
+  "cheapest_shop": "Amazon.it",
+  "by_shop": {
+   "Amazon.it": 1049.99,
+   "Trovaprezzi": 1049.99,
+   "MediaWorld": 1228.27
+  },
+  "source": "negozi"
  }
 ]
