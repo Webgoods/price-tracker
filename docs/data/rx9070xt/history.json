@@ -634,5 +634,19 @@
    "MediaWorld": 1205.71
   },
   "source": "negozi"
+ },
+ {
+  "date": "2026-12-18",
+  "min_price": 967.62,
+  "avg_top10": 1097.58,
+  "offers": 47,
+  "cheapest_model": "Sapphire PULSE Radeon RX 9070 XT AMD 16 GB GDDR6",
+  "cheapest_shop": "Amazon.it",
+  "by_shop": {
+   "Amazon.it": 967.62,
+   "Trovaprezzi": 1062.55,
+   "MediaWorld": 1239.5
+  },
+  "source": "negozi"
  }
 ]

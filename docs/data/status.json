@@ -1,54 +1,54 @@
 {
- "date": "2026-12-17",
- "updated": "2026-12-17T12:09:26+00:00",
+ "date": "2026-12-18",
+ "updated": "2026-12-18T11:00:44+00:00",
  "products": {
   "rx9070xt": {
    "sources": {
-    "Amazon.it": "ok (28)",
+    "Amazon.it": "ok (29)",
     "MediaWorld": "ok (12)",
     "Trovaprezzi": "ok (20)"
    },
-   "offers": 48
+   "offers": 47
   },
   "gmktec-k8-plus": {
    "sources": {
-    "Amazon.it": "ok (23)",
+    "Amazon.it": "ok (21)",
     "MediaWorld": "ok (12)",
-    "Trovaprezzi": "errore: WebSocket chiuso"
+    "Trovaprezzi": "ok (5)"
    },
-   "offers": 3
+   "offers": 7
   },
   "beelink-ser8": {
    "sources": {
     "Amazon.it": "ok (0)",
     "MediaWorld": "ok (12)",
-    "Trovaprezzi": "errore: [Errno 32] Broken pipe"
+    "Trovaprezzi": "ok (1)"
    },
-   "offers": 1
+   "offers": 2
   },
   "geekom-a8-max": {
    "sources": {
     "Amazon.it": "ok (30)",
     "MediaWorld": "ok (12)",
-    "Trovaprezzi": "errore: [Errno 32] Broken pipe"
+    "Trovaprezzi": "ok (1)"
    },
-   "offers": 0
+   "offers": 1
   },
   "gmktec-m7-ultra": {
    "sources": {
     "Amazon.it": "ok (30)",
     "MediaWorld": "ok (12)",
-    "Trovaprezzi": "errore: [Errno 32] Broken pipe"
+    "Trovaprezzi": "ok (3)"
    },
    "offers": 2
   },
   "nipogi-am06-pro": {
    "sources": {
-    "Amazon.it": "ok (20)",
+    "Amazon.it": "ok (25)",
     "MediaWorld": "ok (12)",
-    "Trovaprezzi": "errore: [Errno 32] Broken pipe"
+    "Trovaprezzi": "ok (5)"
    },
-   "offers": 1
+   "offers": 2
   }
  },
  "notified": {}
