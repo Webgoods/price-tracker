@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T11:00:44+00:00",
+ "updated": "2026-12-20T18:38:48+00:00",
  "sources": {
-  "Amazon.it": "ok (30)",
+  "Amazon.it": "errore: HTTP Error 503: Service Unavailable",
   "MediaWorld": "ok (12)",
   "Trovaprezzi": "ok (1)"
  },
@@ -10,8 +10,8 @@
    "rank": 1,
    "model": "PHS memory Memoria RAM da 32 GB, compatibile con il mini PC GEEKOM A8 Max, tipo DDR5 SO DIMM, velocità 5600MHz — Kaufland",
    "shop": "Trovaprezzi",
-   "price": 944.99,
-   "url": "https://www.trovaprezzi.it/goto/976740053?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxWmg1eUVTTXpNaUJlZWozZ0hYV3NhMUZ2blU5L2VubVFBPT01&search=Z2Vla29tIGE4IG1heAkxMjU1&pos=1&nb_results=1&pc=1&sc=0&tc=0&offer_ss=pc&tr=prezzo"
+   "price": 1059.79,
+   "url": "https://www.trovaprezzi.it/goto/976740053?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxVjkxK1BVNWR6NnZMK1JHSFUwZ2o0azlzaUo0M2hIQWJRPT01&search=Z2Vla29tIGE4IG1heAkxMjU1&pos=1&nb_results=1&pc=1&sc=0&tc=0&offer_ss=pc&tr=prezzo"
   }
  ]
 }

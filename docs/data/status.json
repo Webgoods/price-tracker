@@ -1,22 +1,22 @@
 {
- "date": "2026-12-18",
- "updated": "2026-12-18T11:00:44+00:00",
+ "date": "2026-12-20",
+ "updated": "2026-12-20T18:38:48+00:00",
  "products": {
   "rx9070xt": {
    "sources": {
-    "Amazon.it": "ok (29)",
+    "Amazon.it": "errore: HTTP Error 503: Service Unavailable",
     "MediaWorld": "ok (12)",
     "Trovaprezzi": "ok (20)"
    },
-   "offers": 47
+   "offers": 30
   },
   "gmktec-k8-plus": {
    "sources": {
-    "Amazon.it": "ok (21)",
+    "Amazon.it": "errore: HTTP Error 503: Service Unavailable",
     "MediaWorld": "ok (12)",
     "Trovaprezzi": "ok (5)"
    },
-   "offers": 7
+   "offers": 4
   },
   "beelink-ser8": {
    "sources": {
@@ -28,7 +28,7 @@
   },
   "geekom-a8-max": {
    "sources": {
-    "Amazon.it": "ok (30)",
+    "Amazon.it": "errore: HTTP Error 503: Service Unavailable",
     "MediaWorld": "ok (12)",
     "Trovaprezzi": "ok (1)"
    },
@@ -36,19 +36,19 @@
   },
   "gmktec-m7-ultra": {
    "sources": {
-    "Amazon.it": "ok (30)",
+    "Amazon.it": "errore: HTTP Error 503: Service Unavailable",
     "MediaWorld": "ok (12)",
     "Trovaprezzi": "ok (3)"
    },
-   "offers": 2
+   "offers": 0
   },
   "nipogi-am06-pro": {
    "sources": {
-    "Amazon.it": "ok (25)",
+    "Amazon.it": "errore: HTTP Error 503: Service Unavailable",
     "MediaWorld": "ok (12)",
     "Trovaprezzi": "ok (5)"
    },
-   "offers": 2
+   "offers": 1
   }
  },
  "notified": {}
