@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T11:27:15+00:00",
+ "updated": "2026-12-22T11:28:08+00:00",
  "sources": {
-  "Amazon.it": "ok (22)",
+  "Amazon.it": "ok (29)",
   "MediaWorld": "ok (12)",
-  "Trovaprezzi": "errore: [Errno 32] Broken pipe"
+  "Trovaprezzi": "ok (5)"
  },
  "offers": [
   {
@@ -12,6 +12,20 @@
    "shop": "Amazon.it",
    "price": 529.0,
    "url": "https://www.amazon.it/dp/B0FFGS3N7J"
+  },
+  {
+   "rank": 2,
+   "model": "NiPoGi AM06PRO Mini PC Ryzen 7 7730U W 11 Pro (8C/16T fino a 4,5 GHz) 32GB DDR4 — eBay",
+   "shop": "Trovaprezzi",
+   "price": 683.66,
+   "url": "https://www.trovaprezzi.it/goto/958563421?impression=Vzl6eFN4eHZRNFR6eHNPUVlyQmdxUXJTNFppMVp3UmtReTIxcU1Wcjc3UzAxb2FwMXNlcVBnPT01&search=bmlwb2dpIGFtMDYgcHJvCTE1&pos=4&nb_results=5&pc=5&sc=0&tc=0&offer_ss=pc&tr=prezzo"
+  },
+  {
+   "rank": 3,
+   "model": "NiPoGi AM06 PRO Mini PC 32GB DDR4 1TB M.2 SSD, АMD Ryzen 7 7730U, 8C/ 16T",
+   "shop": "Amazon.it",
+   "price": 699.0,
+   "url": "https://www.amazon.it/dp/B0D3HRQ4DR"
   }
  ]
 }
