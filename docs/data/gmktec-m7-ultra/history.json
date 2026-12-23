@@ -370,5 +370,17 @@
    "Amazon.it": 809.96
   },
   "source": "negozi"
+ },
+ {
+  "date": "2026-12-23",
+  "min_price": 586.01,
+  "avg_top10": 807.78,
+  "offers": 3,
+  "cheapest_model": "GMKtec AMD Mini PC Ryzen 7 PRO 6850U (8C/16T, fino a 4,7 GHz), M7 Ultra Mini-PC 32 GB DDR5 RAM 512 GB M.2 SSD, Mini Gaming PC con Radeon 680M, Porta OCuLink, Dual NIC LAN 2.5G, USB4, HDMI 2.1, USB-C",
+  "cheapest_shop": "Amazon.it",
+  "by_shop": {
+   "Amazon.it": 586.01
+  },
+  "source": "negozi"
  }
 ]
