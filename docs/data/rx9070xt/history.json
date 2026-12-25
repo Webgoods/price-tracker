@@ -715,5 +715,19 @@
    "MediaWorld": 1239.5
   },
   "source": "negozi"
+ },
+ {
+  "date": "2026-12-25",
+  "min_price": 1073.0,
+  "avg_top10": 1141.22,
+  "offers": 48,
+  "cheapest_model": "XFX RX 9070XT Swift Gaming 16GB GDDR6 Black",
+  "cheapest_shop": "Amazon.it",
+  "by_shop": {
+   "Amazon.it": 1073.0,
+   "Trovaprezzi": 1082.99,
+   "MediaWorld": 1239.5
+  },
+  "source": "negozi"
  }
 ]

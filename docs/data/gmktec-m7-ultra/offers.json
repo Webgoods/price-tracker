@@ -1,27 +1,20 @@
 {
- "updated": "2026-12-23T11:20:36+00:00",
+ "updated": "2026-12-25T09:54:47+00:00",
  "sources": {
-  "Amazon.it": "ok (28)",
+  "Amazon.it": "ok (29)",
   "MediaWorld": "ok (12)",
-  "Trovaprezzi": "errore: [Errno 32] Broken pipe"
+  "Trovaprezzi": "ok (3)"
  },
  "offers": [
   {
    "rank": 1,
-   "model": "GMKtec AMD Mini PC Ryzen 7 PRO 6850U (8C/16T, fino a 4,7 GHz), M7 Ultra Mini-PC 32 GB DDR5 RAM 512 GB M.2 SSD, Mini Gaming PC con Radeon 680M, Porta OCuLink, Dual NIC LAN 2.5G, USB4, HDMI 2.1, USB-C",
-   "shop": "Amazon.it",
-   "price": 586.01,
-   "url": "https://www.amazon.it/dp/B0FY2Q9DV4"
-  },
-  {
-   "rank": 2,
    "model": "GMKtec Mini PC Gaming, M7 Ultra Ryzen 7 PRO 6850U 32GB DDR5 RAM + 1TB Hard Drive PCle SSD Oculink Dual NIC LAN 2.5G Desktop Computer, Dual USB4, HDMI 2.1, USB-C",
    "shop": "Amazon.it",
    "price": 809.96,
    "url": "https://www.amazon.it/dp/B0DDT1MXF4"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "model": "GMKtec Mini PC M7 Ultra, Ryzen 7 Pro 6850U, 32G RAM 1T SSD",
    "shop": "Amazon.it",
    "price": 1027.36,

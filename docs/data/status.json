@@ -1,34 +1,34 @@
 {
- "date": "2026-12-24",
- "updated": "2026-12-24T15:02:54+00:00",
+ "date": "2026-12-25",
+ "updated": "2026-12-25T09:54:47+00:00",
  "products": {
   "rx9070xt": {
    "sources": {
-    "Amazon.it": "ok (0)",
+    "Amazon.it": "ok (29)",
     "MediaWorld": "ok (12)",
     "Trovaprezzi": "ok (20)"
    },
-   "offers": 30
+   "offers": 48
   },
   "gmktec-k8-plus": {
    "sources": {
-    "Amazon.it": "ok (0)",
+    "Amazon.it": "ok (23)",
     "MediaWorld": "ok (12)",
     "Trovaprezzi": "ok (4)"
    },
-   "offers": 3
+   "offers": 5
   },
   "beelink-ser8": {
    "sources": {
-    "Amazon.it": "ok (0)",
+    "Amazon.it": "ok (30)",
     "MediaWorld": "ok (12)",
     "Trovaprezzi": "ok (1)"
    },
-   "offers": 2
+   "offers": 10
   },
   "geekom-a8-max": {
    "sources": {
-    "Amazon.it": "ok (0)",
+    "Amazon.it": "ok (29)",
     "MediaWorld": "ok (12)",
     "Trovaprezzi": "ok (1)"
    },
@@ -36,22 +36,20 @@
   },
   "gmktec-m7-ultra": {
    "sources": {
-    "Amazon.it": "ok (0)",
+    "Amazon.it": "ok (29)",
     "MediaWorld": "ok (12)",
     "Trovaprezzi": "ok (3)"
    },
-   "offers": 0
+   "offers": 2
   },
   "nipogi-am06-pro": {
    "sources": {
-    "Amazon.it": "ok (0)",
+    "Amazon.it": "ok (25)",
     "MediaWorld": "ok (12)",
     "Trovaprezzi": "ok (4)"
    },
-   "offers": 1
+   "offers": 3
   }
  },
- "notified": {
-  "geekom-a8-max": 923.99
- }
+ "notified": {}
 }
