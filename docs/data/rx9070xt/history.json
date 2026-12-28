@@ -729,5 +729,19 @@
    "MediaWorld": 1239.5
   },
   "source": "negozi"
+ },
+ {
+  "date": "2026-12-28",
+  "min_price": 1033.99,
+  "avg_top10": 1134.94,
+  "offers": 46,
+  "cheapest_model": "XFX - Swift Radeon RX 9070 XT Gaming Edition AMD 16 GB GDDR6 - SPEDIZIONE GRATUITA — Eprice",
+  "cheapest_shop": "Trovaprezzi",
+  "by_shop": {
+   "Trovaprezzi": 1033.99,
+   "Amazon.it": 1083.0,
+   "MediaWorld": 1239.5
+  },
+  "source": "negozi"
  }
 ]
