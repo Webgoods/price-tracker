@@ -533,5 +533,17 @@
    "Trovaprezzi": 1019.96
   },
   "source": "negozi"
+ },
+ {
+  "date": "2026-12-29",
+  "min_price": 1036.96,
+  "avg_top10": 1036.96,
+  "offers": 1,
+  "cheapest_model": "GMKtec Gaming Mini PC K8 Plus AMD Ryzen 7 8845HS (8C/16T, Up to 5.1GHz) 32GB RAM DDR5 512GB SSD, Oculink Desktop Computer/Dual NIC 2.5G/WIFI 6/BT5.2/HDMI 2.1/USB4/USB3.22+USB2.0",
+  "cheapest_shop": "Amazon.it",
+  "by_shop": {
+   "Amazon.it": 1036.96
+  },
+  "source": "negozi"
  }
 ]
