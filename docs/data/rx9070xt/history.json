@@ -756,5 +756,19 @@
    "MediaWorld": 1280.84
   },
   "source": "negozi"
+ },
+ {
+  "date": "2026-12-30",
+  "min_price": 1177.1,
+  "avg_top10": 1193.93,
+  "offers": 48,
+  "cheapest_model": "Powercolor Reaper AMD Radeon RX 9070 XT 16GB GDDR6",
+  "cheapest_shop": "Amazon.it",
+  "by_shop": {
+   "Amazon.it": 1177.1,
+   "Trovaprezzi": 1177.1,
+   "MediaWorld": 1273.64
+  },
+  "source": "negozi"
  }
 ]
