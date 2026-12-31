@@ -770,5 +770,19 @@
    "MediaWorld": 1273.64
   },
   "source": "negozi"
+ },
+ {
+  "date": "2026-12-31",
+  "min_price": 1106.99,
+  "avg_top10": 1164.58,
+  "offers": 47,
+  "cheapest_model": "GIGABYTE - Radeon RX 9070 XT GAMING OC ICE 16G 16 GB GDDR6 PCI Express 5.0 3 x Ventola - SPEDIZIONE GRATUITA — Eprice",
+  "cheapest_shop": "Trovaprezzi",
+  "by_shop": {
+   "Trovaprezzi": 1106.99,
+   "Amazon.it": 1177.1,
+   "MediaWorld": 1272.05
+  },
+  "source": "negozi"
  }
 ]

@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29T11:31:39+00:00",
+ "updated": "2026-12-31T12:10:14+00:00",
  "sources": {
   "Amazon.it": "ok (29)",
   "MediaWorld": "ok (12)",
-  "Trovaprezzi": "errore: [Errno 32] Broken pipe"
+  "Trovaprezzi": "ok (2)"
  },
  "offers": [
   {
